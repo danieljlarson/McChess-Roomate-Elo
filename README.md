@@ -8,6 +8,7 @@ Creates and expected result between (0,1) based on the difference in Elo
 
 Change in Elo, again this is not my work but the same as Chess.com:
 New = r_self + k_factor(games_played) * (score - expected_score(r_self, r_opp))
+This updated the Elo based on the k-factor (explanation to come) and the result compared to the expected result. Elo will change more drastically for a larger difference in Elo, but total points are conserved. 
 
 # K - Factor for few players, few games
 As we are only 5 and will take a while to log an incredible amount of games, I set the K-factor to start at 40 for 10 games and then go down to 30 after that point is reached for each player. A standard K-factor is 20, but 40 is generally used for newer/unranked players, and at the Grandmaster level a common K-factor is 10. I thought this would give us more variability and make the changes in Elo more drastic and fun.
